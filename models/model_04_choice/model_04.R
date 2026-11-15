@@ -5,7 +5,7 @@ rm(list=ls())
 set.seed(100)
 
 nd=14
-T=100
+T=300
 r0=10          #mean start wealth
 k=4            #wealth ratio A to B. 1 = equal
 pA=0.2         #share of agents in group A. 0.5 = half
