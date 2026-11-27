@@ -1,6 +1,6 @@
-# One by one 01: wealth gap
+# One by one 01: wellbeing gap
 
-**Adds to bare:** Group A starts with k = 4 times the wealth of group B. Mean wealth kept at 10 (A 16, B 4).
+**Adds to bare:** Group A starts with k = 4 times the wellbeing of group B. Mean wellbeing kept at 10 (A 16, B 4).
 
 **Setting:** k = 4
 

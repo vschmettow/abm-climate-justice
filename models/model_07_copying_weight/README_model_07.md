@@ -2,11 +2,16 @@
 
 ## 1. What it is
 
-Model 06 plus one dial, w: how much an agent counts a neighbour from the other group when deciding whom to copy. A same-group neighbour counts fully. For an other-group neighbour the agent only sees a share w of the neighbour's advantage: eff = my payoff + w · (their payoff − my payoff). w = 1 means everyone counts fully, w = 0 means the agent copies only its own group.
+Model 06 plus one dial, w: how much an agent counts a neighbour from the other group when deciding whom to copy. 
+A same-group neighbour counts fully. 
+For an other-group neighbour the agent only sees a share w of the neighbour's advantage: 
+eff = my payoff + w · (their payoff − my payoff). 
+w = 1 means everyone counts fully, w = 0 means the agent copies only its own group.
 
 | Parameter | Value | Meaning |
 |---|---|---|
-| w | 1 | weight on an other-group neighbour's advantage. 1 = full (as in model 06), 0 = ignore |
+| w | 1 | weight on an other-group neighbour's advantage. 
+1 = full (as in model 06), 0 = ignore |
 
 ## 2. What changed
 
@@ -14,7 +19,12 @@ One parameter and one line in the copying step: the neighbour's payoff is replac
 
 ## 3. Why
 
-Agents may learn more from their own kind than from the other group (homophily). A hard rule (own group only) would leave agents with no one to copy where the other group surrounds them, and a cap on how many other-group neighbours count would be arbitrary. A weight keeps everyone in view, needs one number, and nests both extremes. The weight is on the advantage, not on the payoff, because payoffs are negative and scaling them would turn a worse neighbour into a better one. Base value 1 because there is no number to ground it; swept later with h.
+Agents may learn more from their own kind than from the other group (homophily). 
+A hard rule (own group only) would leave agents with no one to copy where the other group surrounds them,
+and a cap on how many other-group neighbours count would be arbitrary. 
+A weight keeps everyone in view, needs one number, and nests both extremes. 
+The weight is on the advantage, not on the payoff, because payoffs are negative and scaling them would turn a worse neighbour into a better one. 
+Base value 1 because there is no number to ground it; swept later with h.
 
 ## 4. Baseline result
 

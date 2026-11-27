@@ -1,6 +1,6 @@
 # One by one 02: group share
 
-**Adds to bare:** pA = 0.2: 20% of agents in group A, 80% in B. Wealth still equal.
+**Adds to bare:** pA = 0.2: 20% of agents in group A, 80% in B. Wellbeing still equal.
 
 **Setting:** pA = 0.2
 

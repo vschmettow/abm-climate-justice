@@ -1,16 +1,16 @@
 #model 02. model 01 plus a group share. pA of the agents are in group A (rich), the rest in B.
-#pA = 0.5 gives model 01 back. mean wealth stays at r0 whatever pA and k are.
+#pA = 0.5 gives model 01 back. mean wellbeing stays at r0 whatever pA and k are.
 
 rm(list=ls())
 set.seed(100)
 
 nd=14
 T=100
-r0=10          #mean start wealth
-k=4            #wealth ratio A to B. 1 = equal
+r0=10          #mean start wellbeing
+k=4            #wellbeing ratio A to B. 1 = equal
 pA=0.2         #share of agents in group A. 0.5 = half
-rB=r0/(pA*k+1-pA)  #start wealth B
-rA=k*rB        #start wealth A
+rB=r0/(pA*k+1-pA)  #start wellbeing B
+rA=k*rB        #start wellbeing A
 c=0.1          #cost of restraining
 alpha=0.05     #emission per emitter per year
 D0=267         #excess CO2 today
@@ -86,7 +86,7 @@ image(group,col=c("red","blue"),axes=FALSE,main="grid. red = A, blue = B")
 plot(DH,type="l",xlab="year",ylab="D",main="commons")
 plot(AH,type="l",col="red",ylim=c(0,1),xlab="year",ylab="share active",main="groups")
 lines(BH,col="blue")
-plot(WA,type="l",col="red",ylim=c(0,max(WA)),xlab="year",ylab="mean wealth",main="wealth")
+plot(WA,type="l",col="red",ylim=c(0,max(WA)),xlab="year",ylab="mean wellbeing",main="wellbeing")
 lines(WB,col="blue")
 
 cat("A out:",if(any(AH==0)) min(which(AH==0)) else NA,"  B out:",if(any(BH==0)) min(which(BH==0)) else NA,"\n")

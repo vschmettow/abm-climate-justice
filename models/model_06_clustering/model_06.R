@@ -6,15 +6,15 @@ set.seed(100)
 
 nd=14
 T=100
-r0=10          #mean start wealth
-k=4            #wealth ratio A to B. 1 = equal
+r0=10          #mean start wellbeing
+k=4            #wellbeing ratio A to B. 1 = equal
 pA=0.2         #share of agents in group A. 0.5 = half
 h=1            #clustering of the groups. 0 = random, 1 = fully separated
-sigma=0.3      #spread of wealth within a group. 0 = none
+sigma=0.3      #spread of wellbeing within a group. 0 = none
 pinit=0.5      #share that starts as restrainer
 prand=0.01     #chance to restrain for one year by accident
-rB=r0/(pA*k+1-pA)  #start wealth B
-rA=k*rB        #start wealth A
+rB=r0/(pA*k+1-pA)  #start wellbeing B
+rA=k*rB        #start wellbeing A
 c=0.1          #cost of restraining
 alpha=0.05     #emission per emitter per year
 D0=267         #excess CO2 today
@@ -97,7 +97,7 @@ image(group,col=c("red","blue"),axes=FALSE,main="grid. red = A, blue = B")
 plot(DH,type="l",xlab="year",ylab="D",main="commons")
 plot(AH,type="l",col="red",ylim=c(0,1),xlab="year",ylab="share active",main="groups")
 lines(BH,col="blue")
-plot(WA,type="l",col="red",ylim=c(0,max(WA)),xlab="year",ylab="mean wealth",main="wealth")
+plot(WA,type="l",col="red",ylim=c(0,max(WA)),xlab="year",ylab="mean wellbeing",main="wellbeing")
 lines(WB,col="blue")
 plot(RH,type="l",ylim=c(0,1),xlab="year",ylab="share restraining",main="restraint")
 

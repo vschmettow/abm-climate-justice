@@ -1,21 +1,21 @@
-# Model 01: wealth gap
+# Model 01: wellbeing gap
 
 ## 1. What it is
 
-Model 00 plus one dial, k. Group A starts with k times the wealth of group B. Everything else is the same: everyone emits, no sink, same damage for all.
+Model 00 plus one dial, k. Group A starts with k times the wellbeing of group B. Everything else is the same: everyone emits, no sink, same damage for all.
 
 | Parameter | Value | Meaning |
 |---|---|---|
-| r0 | 10 | mean start wealth, fixed |
-| k | 4 | wealth ratio A to B. 1 = equal, higher = more unequal |
-| rB | 2 · r0 / (1 + k) | start wealth of B |
-| rA | k · rB | start wealth of A |
+| r0 | 10 | mean start wellbeing, fixed |
+| k | 4 | wellbeing ratio A to B. 1 = equal, higher = more unequal |
+| rB | 2 · r0 / (1 + k) | start wellbeing of B |
+| rA | k · rB | start wellbeing of A |
 
-The mean stays at r0 whatever k is, so turning k only moves wealth from B to A, it does not add or remove any. With k = 4: A starts at 16, B at 4.
+The mean stays at r0 whatever k is, so turning k only moves wellbeing from B to A, it does not add or remove any. With k = 4: A starts at 16, B at 4.
 
 ## 2. What changed
 
-Three lines at the top (k, rA, rB), one line in the setup loop that gives each agent its group's wealth. One new plot panel for the grid, one for mean wealth per group.
+Three lines at the top (k, rA, rB), one line in the setup loop that gives each agent its group's wellbeing. One new plot panel for the grid, one for mean wellbeing per group.
 
 ## 3. Why
 
@@ -23,7 +23,7 @@ The first thing the two groups differ in. A single number makes the gap easy to 
 
 ## 4. Baseline result
 
-Damage is the same for everyone, so the poor group simply runs out first. With k = 4, B is out in year 17, A in year 41. Larger k: B earlier, A later. D reaches the same 550 regardless, because everyone emits until they are out and total wealth is the same.
+Damage is the same for everyone, so the poor group simply runs out first. With k = 4, B is out in year 17, A in year 41. Larger k: B earlier, A later. D reaches the same 550 regardless, because everyone emits until they are out and total wellbeing is the same.
 
 | k | B out | A out |
 |---|---|---|

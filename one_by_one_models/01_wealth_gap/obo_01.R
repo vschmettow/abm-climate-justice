@@ -1,15 +1,15 @@
-#one by one 01. bare plus a wealth gap only. group A starts with k times the wealth of group B.
-#k = 1 gives bare back. mean wealth stays at r0.
+#one by one 01. bare plus a wellbeing gap only. group A starts with k times the wellbeing of group B.
+#k = 1 gives bare back. mean wellbeing stays at r0.
 
 rm(list=ls())
 set.seed(100)
 
 nd=14
 T=100
-r0=10          #mean start wealth
-k=4            #wealth ratio A to B. 1 = equal
-rB=2*r0/(1+k)  #start wealth B
-rA=k*rB        #start wealth A
+r0=10          #mean start wellbeing
+k=4            #wellbeing ratio A to B. 1 = equal
+rB=2*r0/(1+k)  #start wellbeing B
+rA=k*rB        #start wellbeing A
 c=0.1          #cost of restraining
 alpha=0.05     #emission per emitter per year
 D0=267         #excess CO2 today

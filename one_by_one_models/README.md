@@ -6,12 +6,20 @@ The main lineage in models/ stacks the changes. This folder shows what each chan
 | Model | Adds to bare | Result (seed 100) |
 |---|---|---|
 | 00 bare | nothing | all out year 29 |
-| 01 wealth gap | k = 4 | poor out 17, rich 41 |
+| 01 wellbeing gap | k = 4 | poor out 17, rich 41 |
 | 02 group share | pA = 0.2 | no effect, all out 29 |
-| 03 wealth spread | sigma = 0.3 | out between year 16 and 49 |
+| 03 wellbeing spread | sigma = 0.3 | out between year 16 and 49 |
 | 04 choice | pinit 0.5, prand 0.01 | restraint gone by year 3, all out 29 |
 | 05 sink | s0 0.045, D_half 200 | all out 40 |
 | 06 clustering | h = 1 | no effect, all out 29 |
 | 07 copying weight | w = 0 | no effect, all out 29 |
+| 08 restraining cost by group | m = 2 | no effect, all out 29 |
+| 09 restraining cost spread | sc = 0.3 | no effect, all out 29 |
+| 10 emissions follow wellbeing | no new parameter | all out 33 |
+| 11 four groups | World Bank classes, shares and levels | out in years 3, 7, 21, 62 |
+| 12 emissions per group from data | real CO2 per country per class | no effect, all out 29 |
+| 13 real population sizes | population per country from data/countries.csv | no effect, all out 29 |
+| 14 damage as a share | v = 1 / 2.5, floor 10%, level or growth | level: nobody out; growth: B out 57, A 90 |
+| 15 falling restraining cost | share of wellbeing, total 2%, half-life 1 year | no effect, all out 29 |
 
-Changes with no effect alone (02, 06, 07) only act once groups differ or agents can choose.
+Changes with no effect alone (02, 06, 07, 08, 09, 12, 13, 15) only act once groups differ or agents can choose.

@@ -6,7 +6,7 @@ set.seed(100)
 
 nd=14
 T=100
-r0=10          #start wealth, same for all
+r0=10          #start wellbeing, same for all
 c=0.1          #cost of restraining
 alpha=0.05     #emission per emitter per year
 D0=267         #excess CO2 today

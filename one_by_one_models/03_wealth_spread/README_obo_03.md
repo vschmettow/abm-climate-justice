@@ -1,4 +1,4 @@
-# One by one 03: wealth spread
+# One by one 03: wellbeing spread
 
 **Adds to bare:** Each agent gets r0 times a random factor, lognormal with mean 1 (sigma = 0.3).
 

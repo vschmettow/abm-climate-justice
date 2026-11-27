@@ -1,0 +1,195 @@
+country,iso3,group,class,population
+United States,USA,1,high,341784857
+Russian Federation,RUS,1,high,143513328
+Japan,JPN,1,high,123366734
+Germany,DEU,1,high,83491249
+United Kingdom,GBR,1,high,69487000
+France,FRA,1,high,68720337
+Italy,ITA,1,high,58915656
+"Korea, Rep.",KOR,1,high,51684564
+Spain,ESP,1,high,49355143
+Canada,CAN,1,high,41651653
+Saudi Arabia,SAU,1,high,36973555
+Poland,POL,1,high,36435861
+Australia,AUS,1,high,27614411
+Chile,CHL,1,high,19859921
+Romania,ROU,1,high,19020271
+Netherlands,NLD,1,high,18087633
+Belgium,BEL,1,high,11941781
+United Arab Emirates,ARE,1,high,11513149
+Czechia,CZE,1,high,10886878
+Portugal,PRT,1,high,10804871
+Sweden,SWE,1,high,10596620
+Greece,GRC,1,high,10413962
+Israel,ISR,1,high,10122800
+Hungary,HUN,1,high,9514251
+Austria,AUT,1,high,9208163
+Switzerland,CHE,1,high,9092436
+Bulgaria,BGR,1,high,6433302
+Singapore,SGP,1,high,6111175
+Denmark,DNK,1,high,6009169
+Finland,FIN,1,high,5646436
+Norway,NOR,1,high,5610870
+Oman,OMN,1,high,5494691
+Ireland,IRL,1,high,5484367
+Slovak Republic,SVK,1,high,5413813
+New Zealand,NZL,1,high,5324700
+Costa Rica,CRI,1,high,5152950
+Kuwait,KWT,1,high,4865298
+Panama,PAN,1,high,4571189
+Croatia,HRV,1,high,3876200
+Uruguay,URY,1,high,3384688
+Qatar,QAT,1,high,2972215
+Lithuania,LTU,1,high,2888774
+Slovenia,SVN,1,high,2130986
+Latvia,LVA,1,high,1847785
+Bahrain,BHR,1,high,1600366
+Cyprus,CYP,1,high,1370754
+Trinidad and Tobago,TTO,1,high,1367764
+Estonia,EST,1,high,1366475
+Guyana,GUY,1,high,835986
+Luxembourg,LUX,1,high,686970
+Malta,MLT,1,high,579704
+Brunei Darussalam,BRN,1,high,466330
+"Bahamas, The",BHS,1,high,403033
+Iceland,ISL,1,high,392404
+Barbados,BRB,1,high,282623
+Seychelles,SYC,1,high,122730
+Antigua and Barbuda,ATG,1,high,94209
+Andorra,AND,1,high,82904
+St. Kitts and Nevis,KNA,1,high,46922
+Liechtenstein,LIE,1,high,41024
+Monaco,MCO,1,high,38341
+San Marino,SMR,1,high,34109
+Palau,PLW,1,high,17663
+Naoero,NRU,1,high,12025
+China,CHN,2,upper middle,1406585000
+Indonesia,IDN,2,upper middle,285721236
+Brazil,BRA,2,upper middle,212812405
+Mexico,MEX,2,upper middle,131946900
+Philippines,PHL,2,upper middle,116786962
+Viet Nam,VNM,2,upper middle,101598527
+"Iran, Islamic Rep.",IRN,2,upper middle,92417681
+Turkiye,TUR,2,upper middle,85878556
+Thailand,THA,2,upper middle,71619863
+South Africa,ZAF,2,upper middle,64747319
+Colombia,COL,2,upper middle,53425635
+Algeria,DZA,2,upper middle,47435312
+Iraq,IRQ,2,upper middle,47020774
+Argentina,ARG,2,upper middle,45851378
+Ukraine,UKR,2,upper middle,38980376
+Malaysia,MYS,2,upper middle,35977838
+Peru,PER,2,upper middle,34576665
+Sri Lanka,LKA,2,upper middle,21756000
+Kazakhstan,KAZ,2,upper middle,20843754
+Guatemala,GTM,2,upper middle,18687881
+Ecuador,ECU,2,upper middle,18289896
+Jordan,JOR,2,upper middle,11520684
+Dominican Republic,DOM,2,upper middle,11520487
+Cuba,CUB,2,upper middle,10937203
+Azerbaijan,AZE,2,upper middle,10246996
+Belarus,BLR,2,upper middle,9085991
+Turkmenistan,TKM,2,upper middle,7618847
+Libya,LBY,2,upper middle,7458555
+Paraguay,PRY,2,upper middle,7013078
+Serbia,SRB,2,upper middle,6549143
+El Salvador,SLV,2,upper middle,6365503
+Georgia,GEO,2,upper middle,3935766
+Mongolia,MNG,2,upper middle,3568978
+Bosnia and Herzegovina,BIH,2,upper middle,3140095
+Armenia,ARM,2,upper middle,3086700
+Jamaica,JAM,2,upper middle,2837077
+Gabon,GAB,2,upper middle,2593130
+Botswana,BWA,2,upper middle,2562122
+Moldova,MDA,2,upper middle,2360527
+Albania,ALB,2,upper middle,2349580
+Equatorial Guinea,GNQ,2,upper middle,1938431
+North Macedonia,MKD,2,upper middle,1820909
+Mauritius,MUS,2,upper middle,1243741
+Fiji,FJI,2,upper middle,933154
+Suriname,SUR,2,upper middle,639850
+Montenegro,MNE,2,upper middle,623129
+Maldives,MDV,2,upper middle,529676
+Cabo Verde,CPV,2,upper middle,527326
+Belize,BLZ,2,upper middle,422924
+Samoa,WSM,2,upper middle,219306
+St. Lucia,LCA,2,upper middle,180149
+Grenada,GRD,2,upper middle,117303
+"Micronesia, Fed. Sts.",FSM,2,upper middle,113683
+Tonga,TON,2,upper middle,103742
+St. Vincent and the Grenadines,VCT,2,upper middle,99924
+Dominica,DMA,2,upper middle,65871
+Marshall Islands,MHL,2,upper middle,36282
+Tuvalu,TUV,2,upper middle,9492
+India,IND,3,lower middle,1463865525
+Pakistan,PAK,3,lower middle,255219554
+Nigeria,NGA,3,lower middle,237527782
+Bangladesh,BGD,3,lower middle,175686899
+"Egypt, Arab Rep.",EGY,3,lower middle,118365995
+Tanzania,TZA,3,lower middle,70545865
+Kenya,KEN,3,lower middle,57532493
+Myanmar,MMR,3,lower middle,54850648
+Angola,AGO,3,lower middle,39040039
+Morocco,MAR,3,lower middle,38430770
+Uzbekistan,UZB,3,lower middle,37053428
+Ghana,GHA,3,lower middle,35064272
+Cote d'Ivoire,CIV,3,lower middle,32711547
+Cameroon,CMR,3,lower middle,29879337
+Nepal,NPL,3,lower middle,29618118
+"Venezuela, RB",VEN,3,lower middle,28516896
+Zambia,ZMB,3,lower middle,21913874
+Senegal,SEN,3,lower middle,18931966
+Cambodia,KHM,3,lower middle,17847982
+Zimbabwe,ZWE,3,lower middle,16950795
+Guinea,GIN,3,lower middle,15099727
+Benin,BEN,3,lower middle,14814460
+Bolivia,BOL,3,lower middle,12581843
+Tunisia,TUN,3,lower middle,12348573
+Haiti,HTI,3,lower middle,11906095
+Honduras,HND,3,lower middle,11005850
+Tajikistan,TJK,3,lower middle,10786734
+Papua New Guinea,PNG,3,lower middle,10762817
+Togo,TGO,3,lower middle,8591626
+Lao PDR,LAO,3,lower middle,7873046
+Kyrgyz Republic,KGZ,3,lower middle,7343064
+Nicaragua,NIC,3,lower middle,7007502
+"Congo, Rep.",COG,3,lower middle,6484437
+Lebanon,LBN,3,lower middle,5849421
+West Bank and Gaza,PSE,3,lower middle,5413596
+Mauritania,MRT,3,lower middle,5315065
+Namibia,NAM,3,lower middle,3092816
+Lesotho,LSO,3,lower middle,2363325
+Timor-Leste,TLS,3,lower middle,1418517
+Eswatini,SWZ,3,lower middle,1256174
+Djibouti,DJI,3,lower middle,1184076
+Comoros,COM,3,lower middle,882847
+Solomon Islands,SLB,3,lower middle,838645
+Bhutan,BTN,3,lower middle,796682
+Vanuatu,VUT,3,lower middle,335169
+Sao Tome and Principe,STP,3,lower middle,240254
+Kiribati,KIR,3,lower middle,136488
+Ethiopia,ETH,4,low,135472051
+"Congo, Dem. Rep.",COD,4,low,112832473
+Sudan,SDN,4,low,51662147
+Uganda,UGA,4,low,51384894
+Afghanistan,AFG,4,low,43844111
+"Yemen, Rep.",YEM,4,low,41773878
+Mozambique,MOZ,4,low,35631653
+Madagascar,MDG,4,low,32740678
+Niger,NER,4,low,27917831
+"Korea, Dem. People's Rep.",PRK,4,low,26571036
+Syrian Arab Republic,SYR,4,low,25620427
+Mali,MLI,4,low,25198821
+Burkina Faso,BFA,4,low,24074580
+Malawi,MWI,4,low,22216120
+Chad,TCD,4,low,21003705
+"Somalia, Fed. Rep.",SOM,4,low,19654739
+Rwanda,RWA,4,low,14569341
+Burundi,BDI,4,low,14390003
+South Sudan,SSD,4,low,12188788
+Sierra Leone,SLE,4,low,8819794
+Liberia,LBR,4,low,5731206
+Central African Republic,CAF,4,low,5513282
+Eritrea,ERI,4,low,3607003
+"Gambia, The",GMB,4,low,2822093
+Guinea-Bissau,GNB,4,low,2249515

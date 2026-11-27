@@ -17,11 +17,14 @@ Two parameters and one term in the commons line: D = D + alpha · nem − s0 · 
 
 ## 3. Why
 
-Without a sink D can only grow, so collapse is certain and the only question is when. The real ocean and land sinks take about half of what is emitted today, but the share per unit of excess has fallen by a third since 1959: the sinks are filling up. The form and the two numbers are a fit to five sourced points (sink_report.md): today's uptake, the 1959 and 2013 rates, and the 2100 value under high emissions. Nobody publishes the sink in this form; it is stated as a fit.
+Without a sink D can only grow, so collapse is certain and the only question is when. 
+The real ocean and land sinks take about half of what is emitted today, but the share per unit of excess has fallen by a third since 1959: the sinks are filling up. 
+The form and the two numbers are a fit to five sourced points (sink_report.md): today's uptake, the 1959 and 2013 rates, and the 2100 value under high emissions. Nobody publishes the sink in this form; it is stated as a fit.
 
 ## 4. Baseline result
 
-D no longer climbs in a straight line. It peaks around 360 in year 30 and then falls, because once the poor are out, 39 emitters add less than the sink removes. Poor out between years 15 and 65 (was 14 to 36 without the sink). Rich: 90% still active in year 100 (all gone by year 93 without the sink). The rich survive because the poor collapsed and the sink recovered.
+D no longer climbs in a straight line. It peaks around 360 in year 30 and then falls, because once the poor are out, 39 emitters add less than the sink removes. 
+Poor out between years 15 and 65 (was 14 to 36 without the sink). Rich: 90% still active in year 100 (all gone by year 93 without the sink). The rich survive because the poor collapsed and the sink recovered.
 
 ## 5. Limitations
 

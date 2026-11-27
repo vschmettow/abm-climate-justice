@@ -1,8 +1,8 @@
-# Model 03: wealth spread
+# Model 03: wellbeing spread
 
 ## 1. What it is
 
-Model 02 plus one dial, sigma: how much wealth scatters inside a group. Each agent gets its group's level (rA or rB) times a random factor. Everything else is the same: k = 4, pA = 0.2, everyone emits, no sink.
+Model 02 plus one dial, sigma: how much wellbeing scatters inside a group. Each agent gets its group's level (rA or rB) times a random factor. Everything else is the same: k = 4, pA = 0.2, everyone emits, no sink.
 
 | Parameter | Value | Meaning |
 |---|---|---|
@@ -12,11 +12,11 @@ The factor is exp(rnorm(0, sigma) − sigma²/2), a lognormal with mean 1, so th
 
 ## 2. What changed
 
-One parameter sigma and one line in the setup loop that multiplies each agent's start wealth by the random factor. The spread is drawn once at the start; nothing in the yearly loop changes.
+One parameter sigma and one line in the setup loop that multiplies each agent's start wellbeing by the random factor. The spread is drawn once at the start; nothing in the yearly loop changes.
 
 ## 3. Why
 
-Until now everyone in a group was identical, so a group always died in one step and any later mechanism would flip a whole group at once. A spread makes agents differ one by one. Lognormal because wealth is skewed in reality (many near the middle, a long tail upward) and because it can never go negative. Group identity and wealth level are now two different things, which later lets mechanisms target by group or by wealth.
+Until now everyone in a group was identical, so a group always died in one step and any later mechanism would flip a whole group at once. A spread makes agents differ one by one. Lognormal because wellbeing is skewed in reality (many near the middle, a long tail upward) and because it can never go negative. Group identity and wellbeing level are now two different things, which later lets mechanisms target by group or by wellbeing.
 
 ## 4. Baseline result
 
@@ -24,7 +24,7 @@ Collapse becomes a stretch instead of a step. Poor: first agent out in year 14, 
 
 ## 5. Limitations
 
-No sink, no income, no mechanism, no choice. The spread is set once; wealth differences only come from the start, not from anything agents do.
+No sink, no income, no mechanism, no choice. The spread is set once; wellbeing differences only come from the start, not from anything agents do.
 
 ## 6. Files
 

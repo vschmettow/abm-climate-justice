@@ -1,15 +1,15 @@
-#model 01. model 00 plus a wealth gap. group A starts with k times the wealth of group B.
-#k = 1 gives model 00 back. mean wealth stays at r0 whatever k is.
+#model 01. model 00 plus a wellbeing gap. group A starts with k times the wellbeing of group B.
+#k = 1 gives model 00 back. mean wellbeing stays at r0 whatever k is.
 
 rm(list=ls())
 set.seed(100)
 
 nd=14
 T=100
-r0=10          #mean start wealth
-k=4            #wealth ratio A to B. 1 = equal
-rB=2*r0/(1+k)  #start wealth B
-rA=k*rB        #start wealth A
+r0=10          #mean start wellbeing
+k=4            #wellbeing ratio A to B. 1 = equal
+rB=2*r0/(1+k)  #start wellbeing B
+rA=k*rB        #start wellbeing A
 c=0.1          #cost of restraining
 alpha=0.05     #emission per emitter per year
 D0=267         #excess CO2 today
@@ -84,7 +84,7 @@ image(group,col=c("red","blue"),axes=FALSE,main="grid. red = A, blue = B")
 plot(DH,type="l",xlab="year",ylab="D",main="commons")
 plot(AH,type="l",col="red",ylim=c(0,1),xlab="year",ylab="share active",main="groups")
 lines(BH,col="blue")
-plot(WA,type="l",col="red",ylim=c(0,max(WA)),xlab="year",ylab="mean wealth",main="wealth")
+plot(WA,type="l",col="red",ylim=c(0,max(WA)),xlab="year",ylab="mean wellbeing",main="wellbeing")
 lines(WB,col="blue")
 
 cat("A out:",if(any(AH==0)) min(which(AH==0)) else NA,"  B out:",if(any(BH==0)) min(which(BH==0)) else NA,"\n")

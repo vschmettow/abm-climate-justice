@@ -1,4 +1,4 @@
-#one by one 03. bare plus a wealth spread only. each agent gets r0 times a random factor.
+#one by one 03. bare plus a wellbeing spread only. each agent gets r0 times a random factor.
 #sigma = 0 gives bare back. mean stays at r0.
 
 rm(list=ls())
@@ -6,12 +6,12 @@ set.seed(100)
 
 nd=14
 T=100
-r0=10          #start wealth, same for all
+r0=10          #start wellbeing, same for all
 c=0.1          #cost of restraining
 alpha=0.05     #emission per emitter per year
 D0=267         #excess CO2 today
 dg=2e-6        #damage dg*D^2
-sigma=0.3      #spread of wealth. 0 = none
+sigma=0.3      #spread of wellbeing. 0 = none
 
 N=nd*nd
 group=array(0,dim=c(nd,nd))
