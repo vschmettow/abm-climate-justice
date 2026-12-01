@@ -21,5 +21,9 @@ The main lineage in models/ stacks the changes. This folder shows what each chan
 | 13 real population sizes | population per country from data/countries.csv | no effect, all out 29 |
 | 14 damage as a share | v = 1 / 2.5, floor 10%, level or growth | level: nobody out; growth: B out 57, A 90 |
 | 15 falling restraining cost | share of wellbeing, total 2%, half-life 1 year | no effect, all out 29 |
+| 16 wellbeing on a log scale | HDI income index read-out, three fairness measures | read-out only, all out 29 |
+| 17 copying on shares | copy the smallest share lost | no effect, all out 29 |
+| 18 damage sized through warming | 0.17% a year per deg C, v = 1 / 2.5, floor 10% | nobody out; A 8.3, B 6.2 at year 100 |
+| 19 poverty line as the floor | out below 3 dollars a day | all out 28 |
 
-Changes with no effect alone (02, 06, 07, 08, 09, 12, 13, 15) only act once groups differ or agents can choose.
+Changes with no effect alone (02, 06, 07, 08, 09, 12, 13, 15, 17) only act once groups differ or agents can choose.

@@ -11,7 +11,7 @@ nG=4           #number of groups
 pG=c(64,58,47,25)/194          #share of agents per group (UNFCCC countries per class)
 lev=c(52957,10938,2488,811)    #income per person per class (GNI per capita 2025, US$)
 h=0            #clustering of the groups. 0 = random, 1 = fully separated
-w=1            #weight on an other-group neighbour's advantage. 1 = full, 0 = ignore
+w=0            #weight on an other-group neighbour's advantage. 1 = full, 0 = ignore
 sigma=0.3      #spread of wellbeing within a group. 0 = none
 pinit=0.5      #share that starts as restrainer
 prand=0.01     #chance to restrain for one year by accident
