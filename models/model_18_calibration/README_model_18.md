@@ -42,8 +42,8 @@ Seed 100. Restraint about 1%. Nobody drops out. D rises to 500 by 2100, peaks at
 | | 2100 | 2300 |
 |---|---|---|
 | World income left (weighted by people) | 88% | 54% |
-| High / upper middle income left | 92% / 88% | 58% / 56% |
-| Lower middle / low income left | 75% / 72% | 24% / 23% |
+| High / upper middle income left | 89% / 88% | 56% / 56% |
+| Lower middle / low income left | 75% / 75% | 24% / 24% |
 
 World loss by 2100 is 12% at 2.2 °C, in line with Burke et al. for that much warming.
 

@@ -25,5 +25,6 @@ The main lineage in models/ stacks the changes. This folder shows what each chan
 | 17 copying on shares | copy the smallest share lost | no effect, all out 29 |
 | 18 damage sized through warming | 0.17% a year per deg C, v = 1 / 2.5, floor 10% | nobody out; A 8.3, B 6.2 at year 100 |
 | 19 poverty line as the floor | out below 3 dollars a day | all out 28 |
+| 20 lasting damage | damage follows the highest D so far | no effect, all out 29 |
 
-Changes with no effect alone (02, 06, 07, 08, 09, 12, 13, 15, 17) only act once groups differ or agents can choose.
+Changes with no effect alone (02, 06, 07, 08, 09, 12, 13, 15, 17, 20) only act once groups differ or agents can choose.

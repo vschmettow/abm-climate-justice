@@ -149,11 +149,12 @@ image(group,col=cols,axes=FALSE,main="grid. bright = high ... dark = low")
 plot(DH,type="l",xlab="year",ylab="D",main="commons")
 par(new=TRUE); plot(TH,type="l",lty=2,axes=FALSE,xlab="",ylab=""); axis(4)   #dashed: warming, deg C
 matplot(GH,type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="share active",main="groups")
-matplot(WH,type="l",lty=1,col=cols,xlab="year",ylab="mean income per person (model units)",main="income")
+gs=numeric(nG); for(g in 1:nG) gs[g]=mean(start[group==g])   #mean start income of each group
+matplot(t(t(WH)/gs),type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="income per person, share of start",main="income")
 plot(RH,type="l",ylim=c(0,1),xlab="year",ylab="share restraining",main="restraint")
 matplot(WI,type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="HDI income index",main="wellbeing")
 
-for(g in 1:nG) cat("group",g,"first out:",if(any(GH[,g]<1)) min(which(GH[,g]<1)) else NA,"all out:",if(any(GH[,g]==0)) min(which(GH[,g]==0)) else NA,"active at T:",round(GH[T,g],2),"income at T / start:",round(WH[T,g]/rG[g],2),"wellbeing start, T:",round(WI[1,g],3),round(WI[T,g],3),"\n")
+for(g in 1:nG) cat("group",g,"first out:",if(any(GH[,g]<1)) min(which(GH[,g]<1)) else NA,"all out:",if(any(GH[,g]==0)) min(which(GH[,g]==0)) else NA,"active at T:",round(GH[T,g],2),"income at T / start:",round(WH[T,g]/gs[g],2),"wellbeing start, T:",round(WI[1,g],3),round(WI[T,g],3),"\n")
 
 #three fairness measures on wellbeing averaged over the run
 cw=numeric(nG); for(g in 1:nG) cw[g]=mean(cum[group==g])

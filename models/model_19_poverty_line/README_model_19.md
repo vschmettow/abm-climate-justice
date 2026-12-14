@@ -1,6 +1,6 @@
 # Model 19: the poverty line as the floor
 
-**This is the frozen base model (30 Nov 2026).** All mechanisms are tested on this file with these settings. Settings are changed only in the sensitivity analysis, one at a time.
+**Frozen as the base on 30 Nov 2026; replaced as the base by model 20 (lasting warming) on 9 Dec 2026.**
 
 ## 1. What it is
 
