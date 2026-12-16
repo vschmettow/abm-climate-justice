@@ -2,7 +2,7 @@
 #runs mech.R for several rates and 10 seeds and writes one row per run to results/trial_carbon_tax.csv.
 #the d_ columns are the difference to the baseline run with the same seed (results/baseline.csv).
 
-thetas=c(0,1,2,3,5,7,10,20,30,40,50,75,100,150,200)   #US$ per tonne of CO2
+thetas=c(0,1,2,3,5,7,10,20,30,40,50,60,75,100,150,200)   #US$ per tonne of CO2. 60 = European average carbon tax 2026 (53.63 euros), reference only
 seeds=100:109
 
 f="mech.R"; if(!file.exists(f)) f="mechanisms/mech.R"; if(!file.exists(f)) f="../mechanisms/mech.R"
@@ -21,7 +21,7 @@ bl=read.csv(file.path(rdir,"baseline.csv"))
 res=NULL
 for(th in thetas){ for(sdx in seeds){
   row=data.frame(mech="carbon_tax",who=4,basis=3,dest=1,theta=th,seed=sdx)
-  for(hz in c(75,Tend)){
+  for(hz in unique(c(75,Tend))){
     run=sub("^set.seed\\([0-9]+\\)",paste0("set.seed(",sdx,")"),txt)
     run=sub("^T=[0-9]+",paste0("T=",hz),run)
     run=sub("^theta=[0-9.]+",paste0("theta=",th),run)
@@ -46,7 +46,7 @@ for(th in thetas){ for(sdx in seeds){
     world_inc_end=sum(pop*resource)/sum(pop*start),moved=mean(MV)))
   #difference to the baseline with the same seed
   b=bl[bl$seed==sdx,]
-  for(nm in c("util_2100","util_pop_2100","maximin_2100","gap_2100","bottom10_2100","gap10_2100","util_2300","util_pop_2300","maximin_2300","gap_2300","bottom10_2300","gap10_2300")) row[[paste0("d_",nm)]]=row[[nm]]-b[[nm]]
+  for(nm in intersect(c("util_2100","util_pop_2100","maximin_2100","gap_2100","bottom10_2100","gap10_2100","util_2300","util_pop_2300","maximin_2300","gap_2300","bottom10_2300","gap10_2300"),names(row))) row[[paste0("d_",nm)]]=row[[nm]]-b[[nm]]
   res=rbind(res,row)
   cat("theta",th,"seed",sdx,"done\n")
 }}

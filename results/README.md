@@ -4,14 +4,17 @@ Tables written by the run scripts in mechanisms/. One row per run. Nothing here 
 
 | File | Made by | What it holds |
 |---|---|---|
-| baseline.csv | mechanisms/run_baseline.R, 9 Dec 2026 | the base model (model 20) without a mechanism, seeds 100 to 109, one row per seed |
-| trial_carbon_tax.csv | mechanisms/run_trial.R, 9 Dec 2026 | carbon tax M01 at 15 rates (0 to 200 US$ per tonne), seeds 100 to 109, one row per run (150 rows) |
+| baseline.csv | mechanisms/run_baseline.R, 14 Dec 2026 | the base model (model 20) without a mechanism, seeds 100 to 109, one row per seed |
+| trial_carbon_tax.csv | mechanisms/run_trial.R, 14 Dec 2026 | carbon tax M01 at 16 rates (0 to 200 US$ per tonne, plus 60 as the European reference), seeds 100 to 109, one row per run (160 rows) |
+| baseline_b.csv | mechanisms/run_baseline_b.R, 14 Dec 2026 | growth variant (model 20b, exploratory) without a mechanism, seeds 100 to 109 |
+| trial_carbon_tax_b.csv | mechanisms/run_trial_b.R, 14 Dec 2026 | carbon tax M01 on the growth variant (model 20b), same 16 rates and 10 seeds |
+| climate_finance.csv | mechanisms/run_climate_finance.R, 15 Dec 2026 | climate finance M02 at 10 rates (0 to 10% of high income countries' income), seeds 100 to 109, one row per run (100 rows) |
 
 ## What is tracked and why
 
 The research question asks which mechanisms improve wellbeing, and whether the answer depends on how wellbeing is counted. So every run is scored in several ways at once.
 
-**Wellbeing of one country** is its income per person on the log scale of the UN Human Development Index, between 0 and 1, averaged over the years of the run. A country that is out scores 0 from then on. Each measure is given twice: to 2100 (`_2100`, 75 years) and to 2300 (`_2300`, the full run).
+**Wellbeing of one country** is its income per person on the log scale of the UN Human Development Index, between 0 and 1, averaged over the years of the run. A country that is out scores 0 from then on. Each measure is given to 2100 (`_2100`, 75 years, the main horizon). If T in the model file is set longer, a second set for the end of the run is added (for example `_2300`).
 
 | Column | What it is | Why it is tracked |
 |---|---|---|

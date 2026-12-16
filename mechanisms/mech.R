@@ -6,7 +6,7 @@ rm(list=ls())
 set.seed(100)
 
 nd=14
-T=275
+T=75           #years, 2026 to 2100
 r0=10          #mean start wellbeing
 nG=4           #number of groups
 pG=c(64,58,47,25)/194          #share of agents per group (UNFCCC countries per class)
@@ -45,10 +45,10 @@ vbar=sum(wg*v) #mean damage factor, weighted by income. keeps the world average 
 pl=3*365       #floor. international poverty line, PPP dollars per person per year (3.00 a day, World Bank 2025)
 
 #the mechanism
-who=4          #who pays. 4 = every country that emits
-basis=3        #what the amount is based on. 3 = tonnes of CO2 emitted
-dest=1         #where the money goes. 1 = nowhere, it is taken out
-theta=3        #the rate. for basis 3: US$ per tonne of CO2. 0 = no mechanism
+who=4          #who pays. 1 = high income countries, 4 = every country that emits
+basis=3        #what the amount is based on. 1 = own income (theta in percent), 3 = tonnes of CO2 emitted
+dest=1         #where the money goes. 1 = nowhere, it is taken out. 3 = lower middle and low income, equal per person
+theta=60       #the rate. for basis 3: US$ per tonne of CO2. 0 = no mechanism. 60 = European average carbon tax 2026 (53.63 euros). run scripts set their own rates
 gt=4.3e9       #tonnes of CO2 per unit of D
 
 N=nd*nd
@@ -128,10 +128,18 @@ for(t in 1:T){
 
   #3b mechanism. pay and get out of this year's income
   for(i in 1:nd){ for(j in 1:nd){
-    pay[i,j]=0; get[i,j]=0; net[i,j]=resource[i,j]
+    pay[i,j]=0; get[i,j]=0
     if(alive[i,j]==0) next
     rb=resource[i,j]-payoff[i,j]   #income before this year's losses
     if(who==4 & basis==3 & grid[i,j]==1) pay[i,j]=theta*tint[i,j]*rb   #carbon tax: rate times tonnes emitted, per person
+    if(who==1 & basis==1 & group[i,j]==1) pay[i,j]=theta/100*rb   #high income pays theta percent of its income
+  }}
+  pot=sum(pay*pop)   #all money paid in this year
+  if(dest==3){ pr=sum(pop[alive==1 & group>=3]); if(pr>0) get[alive==1 & group>=3]=pot/pr }   #shared equally per person in lower middle and low income
+  for(i in 1:nd){ for(j in 1:nd){
+    net[i,j]=resource[i,j]
+    if(alive[i,j]==0) next
+    rb=resource[i,j]-payoff[i,j]
     net[i,j]=resource[i,j]-pay[i,j]+get[i,j]
     sh[i,j]=sh[i,j]+(get[i,j]-pay[i,j])/rb
     if(net[i,j]*k*ppp[group[i,j]]<pl){ alive[i,j]=0; resource[i,j]=0; net[i,j]=0; grid[i,j]=0 }
@@ -170,14 +178,15 @@ for(t in 1:T){
   RH[t]=if(sum(alive)>0) 1-mean(grid[alive==1]) else NA
 }
 
-par(mfrow=c(2,3))
+par(mfrow=c(2,3),mar=c(4,4,3,4))
 cols=c("#feb77e","#e44f64","#842681","#1a1042")   #magma. bright = high income ... dark = low income
 image(group,col=cols,axes=FALSE,main="grid. bright = high ... dark = low")
 plot(DH,type="l",xlab="year",ylab="D",main="commons")
-par(new=TRUE); plot(TH,type="l",lty=2,axes=FALSE,xlab="",ylab=""); axis(4)   #dashed: warming, deg C
+par(new=TRUE); plot(TH,type="l",lty=2,axes=FALSE,xlab="",ylab="",ylim=c(0,max(3,TH))); axis(4)   #dashed: warming, deg C
+mtext("warming, deg C (dashed)",side=4,line=2.5,cex=0.7)
 matplot(GH,type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="share active",main="groups")
 gs=numeric(nG); for(g in 1:nG) gs[g]=mean(start[group==g])   #mean start income of each group
-matplot(t(t(WH)/gs),type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="income per person, share of start",main="income")
+matplot(t(t(WH)/gs),type="l",lty=1,col=cols,ylim=c(0,max(1,t(t(WH)/gs),na.rm=TRUE)),xlab="year",ylab="income per person, share of start",main="income")
 plot(RH,type="l",ylim=c(0,1),xlab="year",ylab="share restraining",main="restraint")
 matplot(WI,type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="HDI income index",main="wellbeing")
 

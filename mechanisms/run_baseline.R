@@ -13,7 +13,7 @@ res=NULL
 for(sdx in 100:109){
   row=data.frame(mech="none",who=0,basis=0,dest=0,theta=0,seed=sdx)
   #two runs with the same seed: to 2100 (75 years) and to the end. the first 75 years are the same in both
-  for(hz in c(75,Tend)){
+  for(hz in unique(c(75,Tend))){
     run=sub("^set.seed\\([0-9]+\\)",paste0("set.seed(",sdx,")"),txt)
     run=sub("^T=[0-9]+",paste0("T=",hz),run)
     eval(parse(text=run))

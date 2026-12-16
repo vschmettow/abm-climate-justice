@@ -20,6 +20,8 @@ After CO2 emissions stop, CO2 in the air falls slowly, but the ocean takes up le
 
 ## 4. Baseline result
 
+Main horizon: 2026 to 2100 (T = 75, set 14 Dec 2026). The numbers below to 2300 come from the earlier long run and are kept as an outlook.
+
 Seed 100, 2026 to 2300. D peaks in year 163 at 581, then falls to 484. Warming 2.2 °C in 2100, 2.45 °C at the end (model 19: 2.17 °C at the end). Low-income countries drop out from year 72, all 25 by year 230. No country of the other groups drops out.
 
 Wellbeing over the run: 0.94 / 0.79 / 0.60 / 0.26. Fairness measures: utilitarian 0.72, maximin 0.26, gap 0.67, almost the same as model 19. To 2100 the run is identical to model 19 (CO2 still rising).

@@ -5,7 +5,7 @@ rm(list=ls())
 set.seed(100)
 
 nd=14
-T=275
+T=75           #years, 2026 to 2100
 r0=10          #mean start wellbeing
 nG=4           #number of groups
 pG=c(64,58,47,25)/194          #share of agents per group (UNFCCC countries per class)
@@ -145,14 +145,15 @@ for(t in 1:T){
   RH[t]=if(sum(alive)>0) 1-mean(grid[alive==1]) else NA
 }
 
-par(mfrow=c(2,3))
+par(mfrow=c(2,3),mar=c(4,4,3,4))
 cols=c("#feb77e","#e44f64","#842681","#1a1042")   #magma. bright = high income ... dark = low income
 image(group,col=cols,axes=FALSE,main="grid. bright = high ... dark = low")
 plot(DH,type="l",xlab="year",ylab="D",main="commons")
-par(new=TRUE); plot(TH,type="l",lty=2,axes=FALSE,xlab="",ylab=""); axis(4)   #dashed: warming, deg C
+par(new=TRUE); plot(TH,type="l",lty=2,axes=FALSE,xlab="",ylab="",ylim=c(0,max(3,TH))); axis(4)   #dashed: warming, deg C
+mtext("warming, deg C (dashed)",side=4,line=2.5,cex=0.7)
 matplot(GH,type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="share active",main="groups")
 gs=numeric(nG); for(g in 1:nG) gs[g]=mean(start[group==g])   #mean start income of each group
-matplot(t(t(WH)/gs),type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="income per person, share of start",main="income")
+matplot(t(t(WH)/gs),type="l",lty=1,col=cols,ylim=c(0,max(1,t(t(WH)/gs),na.rm=TRUE)),xlab="year",ylab="income per person, share of start",main="income")
 plot(RH,type="l",ylim=c(0,1),xlab="year",ylab="share restraining",main="restraint")
 matplot(WI,type="l",lty=1,col=cols,ylim=c(0,1),xlab="year",ylab="HDI income index",main="wellbeing")
 
